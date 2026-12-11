@@ -24,4 +24,4 @@ ax.set_xlabel(r'$t$', fontsize=12)
 ax.grid(alpha=0.4)
 ax.legend()
 
-plt.show(да, я баг)
+plt.show()
