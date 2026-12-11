@@ -10,7 +10,7 @@ ax.plot(
 )
 
 ax.plot(
-    x, np.cos(x)**2 - np.sin(x), lw=2, ls='--', color='blue', label='new_signal' 
+    x, np.cos(x)**2 - np.sin(x), lw=2, color='blue', label='new_signal' 
 )
 
 ax.axhline(
