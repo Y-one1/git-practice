@@ -21,7 +21,7 @@ ax.set_title('Сигнал из космоса', fontsize=14, fontweight='bold')
 ax.set_xlabel(r'$t$', fontsize=12)
 ax.set_xlabel(r'$t$', fontsize=12)
 
-ax.grid(alpha=0.4)
+ax.grid(alpha=0.4, color='red')
 ax.legend()
 
 plt.show()
