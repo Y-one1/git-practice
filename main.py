@@ -9,6 +9,10 @@ ax.plot(
     x, np.sin(x)**2 - np.cos(x), lw=2, color='red', label='signal'
 )
 
+ax.plot(
+    x, np.cos(x)**2 - np.sin(x), lw=2, ls='--', color='blue', label='new_signal' 
+)
+
 ax.axhline(
     y=0, color='grey', alpha=0.75
 )
